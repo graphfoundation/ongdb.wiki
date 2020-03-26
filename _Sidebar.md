@@ -1,6 +1,6 @@
 ![ONgDB](https://cdn.graphfoundation.org/content/uploads/2018/11/18094015/open-source-graph-db-logo.png)
 * [Website](https://www.graphfoundation.org/projects/ongdb)
 * [Wiki home](https://github.com/graphfoundation/ongdb/wiki)
-* [Docs](https://github.com/graphfoundation/ongdb/wiki/ONgDB-Docs)
+* [Docs](https://github.com/graphfoundation/ongdb/wiki/Docs)
 * [Changelog](https://github.com/graphfoundation/ongdb/wiki/Changelog)
 * [Get Involved](https://github.com/graphfoundation/ongdb/wiki/Get-Involved)
