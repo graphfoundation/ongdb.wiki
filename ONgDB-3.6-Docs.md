@@ -25,8 +25,8 @@ This feature adds full-text support for numeric indexes.
 * Commit: https://github.com/graphfoundation/ongdb/pull/25
 * Available: 3.6.0.M1
 
-### [4. Store Version 3.6](https://github.com/graphfoundation/ongdb/wiki/Support-for-numeric-Full-text-searching)
-This feature adds Store Version 3.6 with the ability to migrate between 3.X and 3.6.
+### [4. Store Version 3.6](https://github.com/graphfoundation/ongdb/wiki/Store-Version-3.6)
+This feature adds Store Version 3.6 with the ability to migrate between 3.x and 3.6.
 
 * Commit: https://github.com/graphfoundation/ongdb/pull/24
 * Available: 3.6.0.M1
