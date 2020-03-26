@@ -1,0 +1,1 @@
+This feature adds Store Version 3.6 with the ability to migrate between 3.X and 3.6.
