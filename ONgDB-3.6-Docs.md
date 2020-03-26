@@ -1,4 +1,4 @@
-## Features and Capabilities
+## 3.6 Features
 The 3.6 release includes many feature enhancements and fixes that build on the prior 3.5 release.
 
 ### 1. [Single Property Sort on Multi-Property Sorted Node](https://github.com/graphfoundation/ongdb/wiki/Single-Property-Sort-on-Multi-Property-Sorted-Node-Indexes)
