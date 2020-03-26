@@ -1,0 +1,1 @@
+This feature provides support for numeric full-text searching.
