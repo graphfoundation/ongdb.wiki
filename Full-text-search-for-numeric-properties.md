@@ -1,4 +1,4 @@
-This feature adds full-text support for numeric indexes.
+This feature adds full-text search for numeric properties.
 * Commit: [#25](https://github.com/graphfoundation/ongdb/pull/25)
 * Release: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
 * Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
