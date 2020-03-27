@@ -1,22 +1,23 @@
 This feature adds sort features to full-text indexes.
 
-### Overview of changes:
+### Release
+* Commit: [#17](https://github.com/graphfoundation/ongdb/pull/17)
+* Full: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
+* Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
+
+### Changes
 * Updates the full-text procedures to include optional parameters for sorting (backwards compatible.)
 * Adds sorting integration to full-text's underlying classes. Lucene operations, as well as the Lucene documents themselves, are updated for sorting.
 * Updates SchemaDescriptor and its subclasses to have access to sortIds and sortTypes. Primarily relies on changes in the MultiTokenSchemaDescriptor to actuate event-based updates of sort properties.
 * Updates procedure 'db.indexes' to include a `sortProperties` column.
 * Sorting is persisted over restarts like other indexes. Updates how full-text indexes are internally stored on disk through `SchemaRuleSerialization`, updates the store format. Adds space for sortIds and sortTypes into the store format. 
-* Commit: [#17](https://github.com/graphfoundation/ongdb/pull/17)
-* Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
 
-
-
-### Notes:
+### Notes
 * The internal storage of full-text indexes has changed. A migration of older full-text indexes is required to this newer full-text index format which will occur automatically when upgrading. During the upgrade, the old full-text index will be deleted and a new full-text index will be created.
 * The feature is available for both Node and Relationship full-text indexes.
 * Implemented sort types are `LONG`, `DOUBLE`, and `STRING`.
 
-### Usage:
+### Usage
 Creating an index with sorts is very similar to creating a regular full-text index. Adding sorts is achieved by including a map defining the sorts:
 ```
 CALL db.index.fulltext.createNodeIndex("sortIndex",["Person"],["name"], {}, {born: "LONG", height: "DOUBLE", name: "STRING"})
