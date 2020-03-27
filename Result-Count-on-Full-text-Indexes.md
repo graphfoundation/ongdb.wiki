@@ -1,4 +1,4 @@
-
+This feature provides result counts for full-text indexes.
 * Commit: [#18](https://github.com/graphfoundation/ongdb/pull/18)
 * Release: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
 * Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
