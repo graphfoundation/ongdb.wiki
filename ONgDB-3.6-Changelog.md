@@ -6,4 +6,4 @@ The change log captures summary details for each release. Checkout the [Docs](ht
 * Single Property Sort on Multi-Property Sorted Node Indexes [...](https://github.com/graphfoundation/ongdb/wiki/Single-Property-Sort-on-Multi-Property-Sorted-Node-Indexes)
 * Result Count on Full-text Indexes [...](https://github.com/graphfoundation/ongdb/wiki/Result-Count-on-Full-text-Indexes)
 * Full text search for numeric properties [...](https://github.com/graphfoundation/ongdb/wiki/Full-text-search-for-numeric-properties)
-* Store format change to support sortable indexes [#24](https://github.com/graphfoundation/ongdb/pull/24)
+* Store format change to support sortable indexes [...](https://github.com/graphfoundation/ongdb/wiki/Store-Version-3.6)
