@@ -1,3 +1,5 @@
+These docs provide details on each feature and fix for a release. See the [Changelog](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog) for the ordered history of changes across releases.
+
 ## Features
 The 3.6 release includes many feature enhancements and fixes that build on the prior 3.5 release.
 
