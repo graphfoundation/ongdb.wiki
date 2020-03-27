@@ -1,8 +1,6 @@
 This feature adds sort features to full-text indexes.
-
-### Release
 * Commit: [#17](https://github.com/graphfoundation/ongdb/pull/17)
-* Full: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
+* Release: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
 * Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
 
 ### Changes
