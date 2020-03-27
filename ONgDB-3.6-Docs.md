@@ -1,12 +1,6 @@
 ## Features
 The 3.6 release includes many feature enhancements and fixes that build on the prior 3.5 release.
 
-Four Commits for the major changes:
-- Adds Fulltext Sort (https://github.com/graphfoundation/ongdb/pull/17) 
-- Adds counting of Fulltext results (https://github.com/graphfoundation/ongdb/pull/18)
-- Adds 3.6 Store Version and ability to migrate between 3.X and 3.6 (https://github.com/graphfoundation/ongdb/pull/24) 
-- Adds support for numeric fulltext searching
-
 ### [Single Property Sort on Multi-Property Sorted Node](https://github.com/graphfoundation/ongdb/wiki/Single-Property-Sort-on-Multi-Property-Sorted-Node-Indexes)
 This feature adds sort features to full-text indexes.
 
