@@ -3,7 +3,7 @@ The change log captures summary details for each release. Checkout the [Docs](ht
 ## 3.6.0.M1
 
 ### Kernel
-* Single Property Sort on Multi-Property Sorted Node Indexes
-* Result Count on Full-text Indexes
-* Full-text search and sort on Numbers properties
-* Store format change to support sortable indexes
+* Single Property Sort on Multi-Property Sorted Node Indexes (https://github.com/graphfoundation/ongdb/pull/17)
+* Result Count on Full-text Indexes (https://github.com/graphfoundation/ongdb/pull/18)
+* Full-text search and sort on Number properties
+* Store format change to support sortable indexes (https://github.com/graphfoundation/ongdb/pull/24)
