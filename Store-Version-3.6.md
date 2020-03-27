@@ -1,8 +1,6 @@
 This feature adds Store Version 3.6 with the ability to migrate between 3.x and 3.6.
-
-### Release
-* Commit: [#25](https://github.com/graphfoundation/ongdb/pull/25)
-* Full: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
+* Commit: [#24](https://github.com/graphfoundation/ongdb/pull/24)
+* Release: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
 * Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
 
 ### Changes
