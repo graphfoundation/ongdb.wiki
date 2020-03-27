@@ -15,7 +15,7 @@ This feature provides result counts for full-text indexes.
 * Commit: [#18](https://github.com/graphfoundation/ongdb/pull/18)
 * Available: [3.6.0.M1](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Changelog#360m1)
 
-### [Full-text search for numeric properties](https://github.com/graphfoundation/ongdb/wiki/Support-for-numeric-Full-text-searching)
+### [Full-text search for numeric properties](https://github.com/graphfoundation/ongdb/wiki/Full-text-search-for-numeric-properties)
 This feature adds full-text support for numeric properties.
 
 * Commit: [#25](https://github.com/graphfoundation/ongdb/pull/25)
