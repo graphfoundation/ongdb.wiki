@@ -1,3 +1,5 @@
+This feature adds full-text support for numeric indexes.
+
 ### Release
 * Commit: [#25](https://github.com/graphfoundation/ongdb/pull/25)
 * Full: [3.6](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-Docs)
