@@ -2,6 +2,8 @@
 * This feature provides support for numeric full-text searching.
 * We introduced the ability to full-text index node/relationship properties that are numeric (integers and floating point numbers). This is useful as it allows indexing numeric values as strings, making them searchable, but also still being able to sort on them numerically. 
 
+Commit: [#25](https://github.com/graphfoundation/ongdb/pull/25)
+Available: 3.6.0.M1
 
 
 ## Usage
