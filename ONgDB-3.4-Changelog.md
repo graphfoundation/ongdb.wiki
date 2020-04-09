@@ -16,7 +16,7 @@
 * Upgrade neo4j-driver to 1.7.5
 * Handle Infinity and -Infinity results correctly
 * Now displaying clickable urls in table and graph views
-* Export :history
+* Export `:history`
 * Give user more connection feedback + add connection timeout configuration
 * Export query result records as JSON
 * Support additional `:param` definition. See `:help params` in neo4j-browser for instructions.
