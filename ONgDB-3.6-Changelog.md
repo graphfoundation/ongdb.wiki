@@ -1,5 +1,19 @@
 The change log captures summary details for each release. Checkout the [Docs](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-DOcs) for more details.
 
+## 3.6.0.M2
+
+### Kernel
+* Fix a bug in DETACH DELETE on dense nodes that could lead to inconsistencies.
+* Fix a bug where DETACH DELETE would not lock the relationships being deleted, allowing overlapping transactions to make changes, such as property updates and chain linkage changes, to those records, which could lead to inconsistencies.
+
+### Cypher
+* Fixed a bug where shadowed variable from outer scope would be accessible inside list comprehension when combined with aggregating function.
+* Parsing or compilation related errors are now also logged in the query log.
+
+### Packaging
+* Updated `groupId` to `org.graphfoundation.ongdb`
+* Released artifacts to [Maven Central](https://search.maven.org/search?q=org.graphfoundation)
+
 ## 3.6.0.M1
 
 ### Kernel
