@@ -12,7 +12,7 @@ The change log captures summary details for each release. Checkout the [Docs](ht
 
 ### Packaging
 * Changed `groupId` to `org.graphfoundation.ongdb` from `org.neo4j`
-* Changed `artifactId` to `ongdb-` from `neo4j-`
+* Changed `artifactId` to `ongdb` from `neo4j`
 * Released artifacts to [Maven Central](https://search.maven.org/search?q=org.graphfoundation)
 
 ## 3.6.0.M1
