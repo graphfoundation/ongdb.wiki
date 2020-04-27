@@ -11,7 +11,8 @@ The change log captures summary details for each release. Checkout the [Docs](ht
 * Parsing or compilation related errors are now also logged in the query log.
 
 ### Packaging
-* Updated `groupId` to `org.graphfoundation.ongdb`
+* Changed `groupId` to `org.graphfoundation.ongdb` from `org.neo4j`
+* Changed `artifactId` to `ongdb-` from `neo4j-`
 * Released artifacts to [Maven Central](https://search.maven.org/search?q=org.graphfoundation)
 
 ## 3.6.0.M1
