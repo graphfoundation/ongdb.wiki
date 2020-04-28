@@ -9,7 +9,7 @@ This feature provides result counts for full-text indexes.
 
 
 ### Usage
-Straightforward usage, first create a full-text index and then you will be able to call the `count` procedure. 
+Create a full-text index and then you will be able to call the `count` procedure. 
 
 For example,
 ```
