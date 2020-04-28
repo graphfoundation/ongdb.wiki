@@ -13,10 +13,7 @@ This feature adds full-text search for numeric properties.
 ### Usage
 There are no new procedures to use this new functionality, instead it is directly built into the full-text `query` procedures. To use it simply include a numeric property name when creating the index.
 
-
-
 For example lets suppose we want to be able to search and sort on a property `born` on node label `Person`. We create the full-text index and include `born` in the properties. 
-
 
 ```
 CALL db.index.fulltext.createNodeIndex("testIndex",["Person"],["name", "born], {}, {born: "LONG", name: "STRING"})
