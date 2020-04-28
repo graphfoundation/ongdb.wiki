@@ -21,7 +21,7 @@ This feature adds sort features to full-text indexes.
 
 - The feature is available for both Node and Relationship Fulltext indexes.
 
-- Implemented sort types are "LONG", "DOUBLE", and "STRING".  
+- Implemented sort types are `LONG`, `DOUBLE`, and `STRING`.
 
 
 #### Usage:
