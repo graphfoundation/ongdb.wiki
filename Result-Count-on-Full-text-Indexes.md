@@ -11,14 +11,12 @@ This feature provides result counts for full-text indexes.
 ### Usage
 Straightforward usage, first create a full-text index and then you will be able to call the `count` procedure. 
 
-E.x.
+For example,
 ```
 CALL db.index.fulltext.countNodes("countIndex", "*") YIELD count
 RETURN count
 ```
-
-would return the total number of nodes in the `countIndex`.
-
+would return the total number of nodes in the `countIndex` and
 
 ```
 CALL db.index.fulltext.countNodes("countIndex", "john") YIELD count
