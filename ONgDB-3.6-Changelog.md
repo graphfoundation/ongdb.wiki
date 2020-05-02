@@ -1,5 +1,17 @@
 The change log captures summary details for each release. Checkout the [Docs](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-DOcs) for more details.
 
+## 3.6.0.RC1
+
+### Kernel
+* Update shiro to 1.5.2 to fix BlackDuck warning.
+* Fix a bug where a large aligned allocation may end up extending beyond the end of the grab area.
+
+### Cypher Shell
+* Adds result streaming for explicit transactions.
+
+### Browser
+* Update to 4.0.6
+
 ## 3.6.0.M2
 
 ### Kernel
