@@ -16,7 +16,7 @@ There are no new procedures to use this new functionality, instead it is directl
 For example lets suppose we want to be able to search and sort on a property `born` on node label `Person`. We create the full-text index and include `born` in the properties. 
 
 ```
-CALL db.index.fulltext.createNodeIndex("testIndex",["Person"],["name", "born], {}, {born: "LONG", name: "STRING"})
+CALL db.index.fulltext.createNodeIndex("testIndex",["Person"],["name", "born"], {}, {born: "LONG", name: "STRING"})
 ```
 
 Once the index is created and populated you will be able to query for `Person` nodes using the `born` property like this:
