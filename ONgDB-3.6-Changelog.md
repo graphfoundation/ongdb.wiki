@@ -1,5 +1,16 @@
 The change log captures summary details for each release. Checkout the [Docs](https://github.com/graphfoundation/ongdb/wiki/ONgDB-3.6-DOcs) for more details.
 
+## 3.6.0
+
+### Packaging
+* Fixes windows startup issue.
+
+### Cypher Shell
+* 1.1.13
+
+### Browser
+* Update to 4.0.8
+
 ## 3.6.0.RC1
 
 ### Kernel
