@@ -1,7 +1,7 @@
 ## 3.5.18
 
 ### Kernel
-* Fixes a bug that in rare cases can lead to a JVM crash with a sysmalloc: Assertion or SIGSEGV error message.
+* Fixes a bug that in rare cases can lead to a JVM crash with a `sysmalloc: Assertion` or `SIGSEGV` error message.
 * Includes NodeRecord in dynamic label record load error
 * Attempting to create a full-text index with a non-existent analyser will now fail the creating query, instead of failing at commit time.
 * Fixes issue shrinking high_limit double-unit record back to single-unit
