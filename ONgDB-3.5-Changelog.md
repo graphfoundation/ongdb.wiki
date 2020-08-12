@@ -1,3 +1,14 @@
+## 3.5.19
+
+### Kernel
+* Includes store file name in version/ids debug.log printout
+* The `BatchInserter` now honors the `dbms.read_only` setting. Furthermore, read-only batch inserters are faster to shut down because they don't rebuild indexes.
+* Fixes issue where created indexes would stop being resampled after restart
+
+### Cypher
+* Planner bug fix to avoid cases where the planner gives up without considering all possible plans
+
+
 ## 3.5.18
 
 ### Kernel
