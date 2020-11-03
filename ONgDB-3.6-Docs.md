@@ -96,4 +96,12 @@ This feature adds Store Version 3.6 with the ability to migrate between 3.x and 
 * [Full Details](https://github.com/graphfoundation/ongdb/wiki/Store-Version-3.6)
 
 
+## 3.6.1 Updates
+The 3.6.1 release adds support for pagination and multi-sorting on FulltextIndexes.
+
+In addition to these features the procedures `db.index.fulltext.queryNodes` and `db.index.fulltext.queryRelationships` have been deprecated for `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships` respectively. These latter procedures make use of a configuration map instead of positional configuration parameters. 
+
+### Paging support for Fulltext Indexes
+As of 3.6.1 we've added in pagination support for Fulltext Indexes for the fulltext search procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. It is 
+
 
