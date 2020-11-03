@@ -107,7 +107,12 @@ These `search` procedures make use of a configuration map instead of positional 
 ```
 CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"born", direction: "ASC"}]}) YIELD node, score RETURN node, score
 ```
-The configuration map `{ sortBy: [{property:"born", direction: "ASC"}]}` specifies that the query will be sorted on the property `born` with the direction "ASC". Notice that `sortBy` is a list, which we can use to sort a query multiple times. 
+The configuration map `{ sortBy: [{property:"born", direction: "ASC"}]}` specifies that the query will be sorted on the property `born` with the direction "ASC". 
+
+At this time the configuration map only uses three keys: 
+* `sortBy` used to specify a list of sorts 
+* `pageSize` used to specify the number of results per page
+* `page` used to specify which page to retrieve.  
 
 
 
