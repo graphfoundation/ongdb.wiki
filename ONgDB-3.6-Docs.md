@@ -97,9 +97,19 @@ This feature adds Store Version 3.6 with the ability to migrate between 3.x and 
 
 
 ## 3.6.1 Updates
-The 3.6.1 release adds support for pagination and multi-sorting on FulltextIndexes.
+The 3.6.1 release adds support for pagination and multi-sorting on FulltextIndexes. It also adds procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. 
 
-In addition to these features the procedures `db.index.fulltext.queryNodes` and `db.index.fulltext.queryRelationships` have been deprecated for `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships` respectively. These latter procedures make use of a configuration map instead of positional configuration parameters. 
+
+### Search Procedures Added; Query Procedures Deprecated 
+The procedures `db.index.fulltext.queryNodes` and `db.index.fulltext.queryRelationships` have been deprecated for `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships` respectively. 
+
+These `search` procedures make use of a configuration map instead of positional configuration parameters:
+```
+CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"born", direction: "ASC"}]}) YIELD node, score RETURN node, score
+```
+The configuration map `{ sortBy: [{property:"born", direction: "ASC"}]}` specifies that the query will be sorted on the property `born` with the direction "ASC". Notice that `sortBy` is a list, which we can use to sort a query multiple times. 
+
+
 
 ### Paging support for Fulltext Indexes
 As of 3.6.1 we've added in pagination support for Fulltext Indexes for the fulltext search procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. It is 
