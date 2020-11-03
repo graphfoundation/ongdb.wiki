@@ -97,10 +97,10 @@ This feature adds Store Version 3.6 with the ability to migrate between 3.x and 
 
 
 ## 3.6.1 Updates
-The 3.6.1 release adds support for pagination and multi-sorting on FulltextIndexes. It also adds procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. 
+The 3.6.1 release adds support for pagination and multi-sorting on fulltext indexes. These new features are exclusively supported by the new procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. 
 
 
-### Search Procedures Added; Query Procedures Deprecated 
+### 'Search' Procedures Added; 'Query' Procedures Deprecated 
 The procedures `db.index.fulltext.queryNodes` and `db.index.fulltext.queryRelationships` have been deprecated for `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships` respectively. 
 
 These `search` procedures make use of a configuration map instead of positional configuration parameters:
@@ -115,8 +115,20 @@ At this time the configuration map only uses three keys:
 * `page` used to specify which page to retrieve.  
 
 
-
 ### Paging support for Fulltext Indexes
-As of 3.6.1 we've added in pagination support for Fulltext Indexes for the fulltext search procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. It is 
+The new `searchNodes` and `searchRelationships` procedures support pagination for Fulltext Indexes. 
+
+To page a query simply use the keys `pageSize` and `page` in the configuration map:
+```
+CALL db.index.fulltext.searchNodes("sortIndex", "john*", { pageSize: 10, page: 2 }) YIELD node, score RETURN node, score
+```
+Assuming there are at least 11 results from the initial query, the pagination would return the second page of at most 10 query results. When a page number exceeds the number of query results *no results will be returned.* 
+
+Pagination can be combined with searches:
+```
+CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"born", direction: "ASC"}], pageSize: 10, page: 2}) YIELD node, score RETURN node, score
+```
+the results will be both paged and sorted.
 
 
+### Multi-Sorting for Fulltext Indexes
