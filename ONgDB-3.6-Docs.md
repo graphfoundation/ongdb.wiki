@@ -26,6 +26,8 @@ This will create an index with the following properties:
 Once the index is created and populated, one can run a query with sorting:
 ```
 CALL db.index.fulltext.queryNodes("sortIndex", "john*", "born") YIELD node, score RETURN *
+---------------------------------------------------------------------------------------------------------------
+CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"born"}]}) YIELD node, score RETURN *
 ```
 
 This runs a full-text `john*` query over `sortIndex` and then sorts the matching documents on their `born` property. Any documents (nodes) without a `born` property will be returned last in the list.
@@ -33,6 +35,8 @@ This runs a full-text `john*` query over `sortIndex` and then sorts the matching
 The order of the sort can be reversed by including an optional parameter `DESC`: 
 ```
 CALL db.index.fulltext.queryNodes("sortIndex", "john*", "born", "DESC") YIELD node, score RETURN *
+---------------------------------------------------------------------------------------------------------------
+CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"born", direction: "DESC"}]}) YIELD node, score RETURN *
 ```
 
 The usage is identical for full-text relationship indexes.
