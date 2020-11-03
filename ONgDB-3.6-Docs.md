@@ -156,10 +156,10 @@ Any query results that have the same `born` property will subsequently be sorted
 ├─────────────────────────────────────────────┼
 │{"name":"Max von Sydow","born":1929}         │
 ├─────────────────────────────────────────────┼
-│{"name":"Clint Eastwood","born":1930}        │
+│{"name":"Richard Harris","born":1930}        │
 ├─────────────────────────────────────────────┼
 │{"name":"Gene Hackman","born":1930}          │
 ├─────────────────────────────────────────────┼
-│{"name":"Richard Harris","born":1930}        │
+│{"name":"Clint Eastwood","born":1930}        │
 ├─────────────────────────────────────────────┼ 
 ``` 
