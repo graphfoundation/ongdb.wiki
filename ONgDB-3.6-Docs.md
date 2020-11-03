@@ -132,3 +132,30 @@ the results will be both paged and sorted.
 
 
 ### Multi-Sorting for Fulltext Indexes
+Multi-sorting is now supported by Fulltext indexes made with multiple sorting properties. At query-time a list of sorts is provided which serve as continuous tie-breakers. 
+
+Fulltext indexes with sort are created in their usual way. The `searchNodes/searchRelationships` procedures use the `sortBy` list of sorts to apply to the query: 
+
+```
+CALL db.index.fulltext.searchNodes("personIndex", "*", 
+{sortBy: 
+	[
+		{property: "born", direction: "ASC"},
+		{property: "name", direction: "DESC"}
+	]
+}) YIELD node, score RETURN *
+```
+
+Any query results that have the same `born` property will subsequently be sorted by their `name` in descending order. For example the above multi-sort query could have a result set like this:
+
+```
+├─────────────────────────────────────────────┼
+│{"name":"Max von Sydow","born":1929}         │
+├─────────────────────────────────────────────┼
+│{"name":"Clint Eastwood","born":1930}        │
+├─────────────────────────────────────────────┼
+│{"name":"Gene Hackman","born":1930}          │
+├─────────────────────────────────────────────┼
+│{"name":"Richard Harris","born":1930}        │
+├─────────────────────────────────────────────┼ 
+``` 
