@@ -101,7 +101,7 @@ This feature adds Store Version 3.6 with the ability to migrate between 3.x and 
 
 
 ## 3.6.1 Updates
-The 3.6.1 release adds support for pagination and multi-sorting on fulltext indexes. These new features are exclusively supported by the new procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. 
+The 3.6.1 release adds support for pagination and multi-sorting on full-text indexes. These new features are exclusively supported by the new procedures `db.index.fulltext.searchNodes` and `db.index.fulltext.searchRelationships`. 
 
 
 ### 'Search' Procedures Added; 'Query' Procedures Deprecated 
@@ -119,8 +119,8 @@ At this time the configuration map only uses three keys:
 * `page` used to specify which page to retrieve.  
 
 
-### Paging support for Fulltext Indexes
-The new `searchNodes` and `searchRelationships` procedures support pagination for Fulltext Indexes. 
+### Paging support for Full-text Indexes
+The new `searchNodes` and `searchRelationships` procedures support pagination for Full-text Indexes. 
 
 To page a query simply use the keys `pageSize` and `page` in the configuration map:
 ```
