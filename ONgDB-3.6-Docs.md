@@ -135,7 +135,7 @@ CALL db.index.fulltext.searchNodes("sortIndex", "john*", { sortBy: [{property:"b
 the results will be both paged and sorted.
 
 
-### Multi-Sorting for Fulltext Indexes
+### Multi Property Sort on Multi-Property Sorted Node
 Multi-sorting is now supported by Fulltext indexes made with multiple sorting properties. At query-time a list of sorts is provided which serve as continuous tie-breakers. 
 
 Fulltext indexes with sort are created in their usual way. The `searchNodes/searchRelationships` procedures use the `sortBy` list of sorts to apply to the query: 
