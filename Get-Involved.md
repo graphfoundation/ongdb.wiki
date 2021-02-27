@@ -1,5 +1,5 @@
 ### Become a Committer
-We love to see contributors showing the commitment that means we can make you a committer and invite you join in to shape the future of a project. A Committer is a term used at TGF to signify someone who is committed to a particular project. It brings with it the privilege of write access to the project repository and resources.
+We love to see contributors showing the commitment that means we can make you a committer and invite you join in to shape the future of a project. A Committer is a term used at Graph Foundation to signify someone who is committed to a particular project. It brings with it the privilege of write access to the project repository and resources.
 
 Steps to become a committer:
 
