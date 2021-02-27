@@ -1,6 +1,6 @@
 ## 1.0.0-alpha01
 
-* [ONGDB-11] - Dependency version must be valid version for cypher compatibility
+* [ONGDB-11](https://jira.graphfoundation.org/browse/ONGDB-11) - Dependency version must be valid version for cypher compatibility
 * [ONGDB-12] - Execution list-all-licenses fails because dependencies could not be resolved
 * [ONGDB-13] - Missing license requirements files
 * [ONGDB-14] - Restart version to 1.0.0
