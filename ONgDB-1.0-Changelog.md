@@ -1,3 +1,22 @@
+## 1.0.0-beta01
+
+* [ONGDB-111](https://jira.graphfoundation.org/browse/ONGDB-111) - Apache Shiro is outdated and needs latest security patches
+* [ONGDB-135](https://jira.graphfoundation.org/browse/ONGDB-135) - Upgrade maven-shade-plugin to more recent version
+* [ONGDB-210](https://jira.graphfoundation.org/browse/ONGDB-210) - ONgDB should have proper authentication realm
+* [ONGDB-220](https://jira.graphfoundation.org/browse/ONGDB-220) - Support Java Driver 1.7.5
+* [ONGDB-227](https://jira.graphfoundation.org/browse/ONGDB-227) - BoltCausalClusteringIT tests failing for updated java driver to 1.7.5
+* [ONGDB-236](https://jira.graphfoundation.org/browse/ONGDB-236) - Update build system tooling
+* [ONGDB-237](https://jira.graphfoundation.org/browse/ONGDB-237) - BoltCausalClusteringIT test failing on release because database cannot receive writes as a follower
+* [ONGDB-238](https://jira.graphfoundation.org/browse/ONGDB-238) - Nexus release failing javadoc stage for procedure-compiler-integration-tests
+* [ONGDB-239](https://jira.graphfoundation.org/browse/ONGDB-239) - Disable UDC by default
+* [ONGDB-240](https://jira.graphfoundation.org/browse/ONGDB-240) - ONgDB needs proper server config for threads
+* [ONGDB-241](https://jira.graphfoundation.org/browse/ONGDB-241) - Metrics should be output with ongdb group
+* [ONGDB-243](https://jira.graphfoundation.org/browse/ONGDB-243) - Windows packaging needs updated properly for ONgDB
+* [ONGDB-244](https://jira.graphfoundation.org/browse/ONGDB-244) - Windows package failing to startup with invalid start command
+* [ONGDB-245](https://jira.graphfoundation.org/browse/ONGDB-245) - Improve packaged ongdb.config with better defaults
+* [ONGDB-248](https://jira.graphfoundation.org/browse/ONGDB-248) - ONgDB service fails to start on Windows with service 'ongdb' not found
+
+
 ## 1.0.0-alpha01
 
 * [ONGDB-11](https://jira.graphfoundation.org/browse/ONGDB-11) - Dependency version must be valid version for cypher compatibility
