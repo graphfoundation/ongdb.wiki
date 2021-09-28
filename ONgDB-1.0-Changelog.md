@@ -1,3 +1,8 @@
+## 1.0.0
+* [ONGDB-249](https://jira.graphfoundation.org/browse/ONGDB-249) – Bump httpclient from 4.5.2 to 4.5.13
+* [ONGDB-250](https://jira.graphfoundation.org/browse/ONGDB-250) – Bump shiro-core from 1.5.3 to 1.6.0
+* [ONGDB-253](https://jira.graphfoundation.org/browse/ONGDB-253) – Bump ONgDB Browser to 1.0.0
+
 ## 1.0.0-beta01
 
 * [ONGDB-111](https://jira.graphfoundation.org/browse/ONGDB-111) - Apache Shiro is outdated and needs latest security patches
