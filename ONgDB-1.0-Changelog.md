@@ -1,3 +1,10 @@
+## 1.0.1
+* [ONGDB-274](https://jira.graphfoundation.org/browse/ONGDB-274) – TLSv1 and TLSv1.1 are no longer supported and expected to fail
+* [ONGDB-276](https://jira.graphfoundation.org/browse/ONGDB-276) – Upgrade Shiro to 1.9.0
+* [ONGDB-280](https://jira.graphfoundation.org/browse/ONGDB-280) – Remove log4j 1.2.17 to fix critical vulnerability
+* [ONGDB-281](https://jira.graphfoundation.org/browse/ONGDB-281) – Upgrade commons-compress to 1.21 to fix high vulnerabilities
+* [ONGDB-283](https://jira.graphfoundation.org/browse/ONGDB-283) – Upgrade org.eclipse.jetty version to 9.4.12.v20180830
+
 ## 1.0.0
 * [ONGDB-249](https://jira.graphfoundation.org/browse/ONGDB-249) – Bump httpclient from 4.5.2 to 4.5.13
 * [ONGDB-250](https://jira.graphfoundation.org/browse/ONGDB-250) – Bump shiro-core from 1.5.3 to 1.6.0
