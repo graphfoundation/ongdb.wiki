@@ -1,1 +1,1 @@
-Coming soon..
+We need a community contributor for our documentation. Please email devrel@graphfoundation.org if you are interested. Thank you!
