@@ -3,7 +3,6 @@
 * [ONGDB-285](https://jira.graphfoundation.org/browse/ONGDB-285) - Upgrade junit to 4.13.2
 * [ONGDB-287](https://jira.graphfoundation.org/browse/ONGDB-287) - Remove unused log4j dependency
 * [ONGDB-289](https://jira.graphfoundation.org/browse/ONGDB-289) - Upgrade httpclient to 4.5.13 to fix security vulnerabilities
-* [ONGDB-290](https://jira.graphfoundation.org/browse/ONGDB-290) - Update poms for 1.0.2
 * [ONGDB-291](https://jira.graphfoundation.org/browse/ONGDB-291) - Upgrade bcprov-jdk15on to 1.70
 * [ONGDB-292](https://jira.graphfoundation.org/browse/ONGDB-292) - Upgrade gson from 2.8.2 to 2.8.9
 * [ONGDB-293](https://jira.graphfoundation.org/browse/ONGDB-293) - Upgrade netty to 4.1.42.Final to fix security vulnerability
