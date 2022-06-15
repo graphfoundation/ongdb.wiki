@@ -1,3 +1,13 @@
+## 1.0.2
+* [ONGDB-284](https://jira.graphfoundation.org/browse/ONGDB-284) - Upgrade org.eclipse.jetty version to 9.4.46
+* [ONGDB-285](https://jira.graphfoundation.org/browse/ONGDB-285) - Upgrade junit to 4.13.2
+* [ONGDB-287](https://jira.graphfoundation.org/browse/ONGDB-287) - Remove unused log4j dependency
+* [ONGDB-289](https://jira.graphfoundation.org/browse/ONGDB-289) - Upgrade httpclient to 4.5.13 to fix security vulnerabilities
+* [ONGDB-290](https://jira.graphfoundation.org/browse/ONGDB-290) - Update poms for 1.0.2
+* [ONGDB-291](https://jira.graphfoundation.org/browse/ONGDB-291) - Upgrade bcprov-jdk15on to 1.70
+* [ONGDB-292](https://jira.graphfoundation.org/browse/ONGDB-292) - Upgrade gson from 2.8.2 to 2.8.9
+* [ONGDB-293](https://jira.graphfoundation.org/browse/ONGDB-293) - Upgrade netty to 4.1.42.Final to fix security vulnerability
+
 ## 1.0.1
 * [ONGDB-274](https://jira.graphfoundation.org/browse/ONGDB-274) – TLSv1 and TLSv1.1 are no longer supported and expected to fail
 * [ONGDB-276](https://jira.graphfoundation.org/browse/ONGDB-276) – Upgrade Shiro to 1.9.0
