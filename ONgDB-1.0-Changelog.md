@@ -1,11 +1,11 @@
 ## 1.0.3
-* [ONGDB-294] - Upgrade to Jackson 2.13.3
-* [ONGDB-299] - Upgrade io.netty:netty-all to 4.1.44.Final to fix high security vulnerability
-* [ONGDB-301] - Upgrade com.hazelcast:hazelcast-all to 3.10.1 to fix high security vulnerability
-* [ONGDB-300] - Upgrade org.mozilla:rhino to 1.7.12 to fix high security vulnerability
-* [ONGDB-295] - Upgrade maven-gpg-plugin to 3.0.1
-* [ONGDB-296] - Upgrade nexus-staging-maven-plugin to 1.6.13
-* [ONGDB-302] - Upgrade com.puppycrawl.tools:checkstyle to 8.29 to fix medium security vulnerability
+* [ONGDB-294](https://jira.graphfoundation.org/browse/ONGDB-294) - Upgrade to Jackson 2.13.3
+* [ONGDB-299](https://jira.graphfoundation.org/browse/ONGDB-299) - Upgrade io.netty:netty-all to 4.1.44.Final to fix high security vulnerability
+* [ONGDB-301](https://jira.graphfoundation.org/browse/ONGDB-301) - Upgrade com.hazelcast:hazelcast-all to 3.10.1 to fix high security vulnerability
+* [ONGDB-300](https://jira.graphfoundation.org/browse/ONGDB-300) - Upgrade org.mozilla:rhino to 1.7.12 to fix high security vulnerability
+* [ONGDB-295](https://jira.graphfoundation.org/browse/ONGDB-295) - Upgrade maven-gpg-plugin to 3.0.1
+* [ONGDB-296](https://jira.graphfoundation.org/browse/ONGDB-296) - Upgrade nexus-staging-maven-plugin to 1.6.13
+* [ONGDB-302](https://jira.graphfoundation.org/browse/ONGDB-302) - Upgrade com.puppycrawl.tools:checkstyle to 8.29 to fix medium security vulnerability
 
 ## 1.0.2
 * [ONGDB-284](https://jira.graphfoundation.org/browse/ONGDB-284) - Upgrade org.eclipse.jetty version to 9.4.46
