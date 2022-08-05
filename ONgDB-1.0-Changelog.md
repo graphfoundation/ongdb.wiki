@@ -1,3 +1,10 @@
+## 1.0.4
+* [ONGDB-304](https://jira.graphfoundation.org/browse/ONGDB-304) - Fixes KeyStores with multiple certificates are not supported
+* [ONGDB-311](https://jira.graphfoundation.org/browse/ONGDB-311) - Bump shiro-core to 1.9.1
+* [ONGDB-312](https://jira.graphfoundation.org/browse/ONGDB-312) - Fixes metric output with incorrect names
+* [ONGDB-313](https://jira.graphfoundation.org/browse/ONGDB-313) - Fixes usage data keys to be consistent
+* [ONGDB-314](https://jira.graphfoundation.org/browse/ONGDB-314) - Adds 2021b Pacific/Kanton timezone
+
 ## 1.0.3
 * [ONGDB-294](https://jira.graphfoundation.org/browse/ONGDB-294) - Upgrade to Jackson 2.13.3
 * [ONGDB-299](https://jira.graphfoundation.org/browse/ONGDB-299) - Upgrade io.netty:netty-all to 4.1.44.Final to fix high security vulnerability
