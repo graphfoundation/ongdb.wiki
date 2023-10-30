@@ -1,3 +1,11 @@
+## 1.0.5
+* [ONGDB-288](https://jira.graphfoundation.org/browse/ONGDB-288) - Upgrade netty to 4.1.75.Final to fix security vulnerabilities
+* [ONGDB-317](https://jira.graphfoundation.org/browse/ONGDB-317) - Upgrade com.hazelcast:hazelcast-all to 3.12.12
+* [ONGDB-318](https://jira.graphfoundation.org/browse/ONGDB-318) - Bump co.unruly:java-8-matchers to 1.6
+* [ONGDB-399](https://jira.graphfoundation.org/browse/ONGDB-399) - Bump shiro-core from 1.9.1 to 1.10.0
+* [ONGDB-400](https://jira.graphfoundation.org/browse/ONGDB-400) - Bump jackson-databind from 2.13.3 to 2.13.4.2
+* [ONGDB-401](https://jira.graphfoundation.org/browse/ONGDB-401) - Bump jetty-server from 9.4.46.v20220331 to 9.4.51.v20230217
+
 ## 1.0.4
 * [ONGDB-304](https://jira.graphfoundation.org/browse/ONGDB-304) - Fixes KeyStores with multiple certificates are not supported
 * [ONGDB-311](https://jira.graphfoundation.org/browse/ONGDB-311) - Bump shiro-core to 1.9.1
