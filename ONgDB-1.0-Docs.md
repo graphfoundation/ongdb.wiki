@@ -1,1 +1,1 @@
-Docs are live at https://docs.ongdb.com.
+ONgDB documentation is available at https://docs.ongdb.com.
